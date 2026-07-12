@@ -1,0 +1,5 @@
+pypdf==6.10.0
+pyinstaller==6.21.0
+httpx==0.28.1
+Markdown==3.10.2
+

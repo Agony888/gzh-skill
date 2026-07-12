@@ -1,0 +1,13 @@
+.build-venv/
+.build-tmp/
+.installer-qa/
+.test-tmp/
+.test-write/
+.test-write-py/
+build/
+dist/
+release/
+*.spec
+__pycache__/
+*.py[cod]
+
